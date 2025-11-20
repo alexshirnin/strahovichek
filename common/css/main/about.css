@@ -1,0 +1,11 @@
+.main-about {
+  padding: 100px 0;
+  background: linear-gradient(2.29deg, rgba(255, 255, 255, 0.46) 5.92%, rgba(239, 242, 247, 0.962349) 20.51%, rgba(242, 244, 248, 0.967863) 78.14%, #FFFFFF 97.17%);
+}
+@media (max-width: 991px) {
+  .main-about {
+    padding: 50px 0;
+  }
+}
+
+/*# sourceMappingURL=about.css.map */

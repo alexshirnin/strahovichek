@@ -1,0 +1,261 @@
+<!DOCTYPE HTML>
+<html lang="ru">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no"/>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <link rel="apple-touch-icon" sizes="180x180" href="common/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="common/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="common/img/favicons/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="common/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="common/img/favicons/site.webmanifest">
+    <link rel="mask-icon" href="common/img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-TileImage" content="common/img/favicons/mstile-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <title>Страховичек</title>
+    <link rel="stylesheet" href="common/css/bootstrap5.0.2.min.css">
+    <link rel="stylesheet" href="common/css/bootstrap-datepicker_1.9.0.min.css">
+    <link rel="stylesheet" href="common/css/bootstrap-select.css">
+    <link rel="stylesheet" href="common/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="common/css/owl.theme.default.css">
+    <link rel="stylesheet" href="common/css/style.css">
+</head>
+<body class="unhead">
+<header class="header">
+    <div class="menu-top">
+        <div class="menu-top--wrap">
+            <div class="menu-top--logo">
+                <a href="/" class="menu-top--logo-link"><img src="common/img/logo-top.svg" alt="logo"></a>
+            </div>
+            <nav class="menu-top--nav">
+                <div class="menu-top--nav-links">
+                    <a href="javascript:void(0);" class="menu-top--nav-links-link active">Главная</a>
+                    <span class="drop-menu js-menu-drop">
+                      <span class="drop-menu--title">О сервисе</span>
+                      <span class="menu-dropping">
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">Пункт1</i></a>
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">Пункт2</i></a>
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">Пункт3</i></a>
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">Пункт4</i></a>
+                      </span>
+                    </span>
+                    <span class="drop-menu js-menu-drop">
+                      <span class="drop-menu--title">Расчитать полис</span>
+                      <span class="menu-dropping">
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">КАСКО</i></a>
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">ОСАГО</i></a>
+                        <a href="javascript:void(0);"><i class="menu-top--nav-links-link">Ипотека</i></a>
+                      </span>
+                    </span>
+                    <a href="javascript:void(0);" class="menu-top--nav-links-link">Связаться с нами</a>
+                </div>
+                <a href="javascript:void(0);" class="menu-top--lk" data-bs-toggle="modal" data-bs-target="#calculateModal">
+                <span class="menu-top--lk-wrap">
+                    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="34" height="34" rx="10" fill="#DEE2ED"/>
+                        <path d="M16.8 17.667C14.7313 17.667 12.7474 18.4888 11.2846 19.9516C9.82178 21.4143 9 23.3983 9 25.467C9 25.6261 9.06321 25.7787 9.17574 25.8913C9.28826 26.0038 9.44087 26.067 9.6 26.067C9.75913 26.067 9.91174 26.0038 10.0243 25.8913C10.1368 25.7787 10.2 25.6261 10.2 25.467C10.2 23.7166 10.8954 22.0378 12.1331 20.8001C13.3708 19.5623 15.0496 18.867 16.8 18.867C18.5504 18.867 20.2292 19.5623 21.4669 20.8001C22.7046 22.0378 23.4 23.7166 23.4 25.467C23.4 25.6261 23.4632 25.7787 23.5757 25.8913C23.6883 26.0038 23.8409 26.067 24 26.067C24.1591 26.067 24.3117 26.0038 24.4243 25.8913C24.5368 25.7787 24.6 25.6261 24.6 25.467C24.6 24.4427 24.3982 23.4284 24.0063 22.4821C23.6143 21.5357 23.0397 20.6759 22.3154 19.9516C21.5911 19.2273 20.7313 18.6527 19.7849 18.2607C18.8386 17.8687 17.8243 17.667 16.8 17.667Z" fill="#3F5060"/>
+                        <path d="M16.7998 16.646C17.352 16.6312 17.8958 16.5077 18.4001 16.2825C18.9044 16.0573 19.3594 15.7348 19.7389 15.3336C20.1185 14.9323 20.4151 14.4601 20.6119 13.944C20.8088 13.4279 20.9018 12.8781 20.8858 12.326C20.9026 11.7734 20.8102 11.2229 20.6137 10.7062C20.4173 10.1894 20.1207 9.71648 19.7411 9.31456C19.3615 8.91265 18.9063 8.58963 18.4015 8.36405C17.8968 8.13847 17.3525 8.01475 16.7998 8C16.2472 8.01475 15.7029 8.13847 15.1982 8.36405C14.6934 8.58963 14.2382 8.91265 13.8586 9.31456C13.479 9.71648 13.1824 10.1894 12.986 10.7062C12.7895 11.2229 12.6971 11.7734 12.7138 12.326C12.6979 12.8781 12.7909 13.4279 12.9878 13.944C13.1846 14.4601 13.4812 14.9323 13.8608 15.3336C14.2403 15.7348 14.6952 16.0573 15.1996 16.2825C15.7039 16.5077 16.2477 16.6312 16.7998 16.646ZM16.7998 9.2C17.195 9.21466 17.5833 9.30729 17.9425 9.47254C18.3016 9.63779 18.6246 9.87241 18.8928 10.1629C19.161 10.4534 19.3692 10.7941 19.5053 11.1653C19.6414 11.5365 19.7027 11.931 19.6858 12.326C19.7019 12.7205 19.6399 13.1143 19.5035 13.4849C19.367 13.8554 19.1588 14.1953 18.8906 14.4852C18.6225 14.7751 18.2998 15.0091 17.941 15.174C17.5822 15.3389 17.1944 15.4313 16.7998 15.446C16.4053 15.4313 16.0175 15.3389 15.6587 15.174C15.2999 15.0091 14.9772 14.7751 14.7091 14.4852C14.4409 14.1953 14.2327 13.8554 14.0962 13.4849C13.9598 13.1143 13.8978 12.7205 13.9138 12.326C13.897 11.931 13.9583 11.5365 14.0944 11.1653C14.2305 10.7941 14.4387 10.4534 14.7069 10.1629C14.9751 9.87241 15.298 9.63779 15.6572 9.47254C16.0164 9.30729 16.4047 9.21466 16.7998 9.2Z" fill="#3F5060"/>
+                    </svg>
+                    <span>Личный кабинет</span>
+                </span>
+                </a>
+                <div class="menu-top--nav-overlay"></div>
+            </nav>
+
+
+
+            <div class="js-mob-btn">
+                <img src="common/img/ico-burger.svg" alt="" class="menu-open">
+                <img src="common/img/ico-close-menu.svg" alt="" class="menu-close">
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="section-head">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="breadcrumbs">
+                        <a href="/">Главная</a>
+                        <span>Документы</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-form">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="section-form--title block-title-24">Рассчитать страховой полис КАСКО</div>
+
+                    <div class="section-form--crumbs">
+                        <a href="javascript:void(0);">Оформление</a>
+                        <a href="javascript:void(0);">Выбор предложения</a>
+                        <span>Покупка</span>
+                    </div>
+
+
+                    <form class="form-insurance">
+                        <div class="form-block">
+                            <div class="form-block--title">Информация об автомобиле</div>
+                            <div class="form-block--row">
+                                <div class="form-input with-tooltip enter-number">
+                                    <input type="text" class="form-control" placeholder="Госномер">
+                                    <i class="tooltip-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Введите гос. номер ТС и мы заполним модификацию автоматически"></i>
+                                </div>
+
+                                <a  href="javascript:void(0);" class="btn page-btn no-title"></a>
+
+                                <div class="form-input number-about">
+                                    Введите гос. номер ТС и мы заполним модификацию автоматически
+                                </div>
+
+                                <div class="form-input w-100">
+                                    <label class="form-check-label">
+                                        <input class="form-check-input" type="checkbox" value="">
+                                        <span>Без госномера</span>
+                                    </label>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+
+                        <div class="form-buttons">
+
+
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="footer-top">
+                    <a href="javascript:void(0);" class="btn page-btn no-arrow">
+                        <span>Зарегистрироваться</span>
+                    </a>
+                </div>
+                <div class="footer-middle">
+                    <div class="footer-menu">
+                        <div class="footer-menu--links">
+                            <a href="javascript:void(0);">ОСАГО</a>
+                            <a href="javascript:void(0);">Страхование ипотеки</a>
+                            <a href="javascript:void(0);">Проверка авто</a>
+                            <a href="javascript:void(0);">Запись на техосмотр</a>
+                            <a href="javascript:void(0);">О портале</a>
+                            <a href="javascript:void(0);">Партнерсая программа</a>
+                            <a href="javascript:void(0);">Вакансии</a>
+                            <a href="javascript:void(0);">Контакты</a>
+                        </div>
+                        <div class="footer-menu--documents">
+                            <a href="javascript:void(0);">Документы и правила страхования</a>
+                            <a href="javascript:void(0);">Политика конфденциальности</a>
+                            <a href="javascript:void(0);">Пользовательское соглашение</a>
+                            <a href="javascript:void(0);">Проверка полиса по РСА</a>
+                        </div>
+                    </div>
+                    <div class="pay-cards">
+                        <a href="javascript:void(0);" class="visa">
+                            <img src="common/img/logo-visa-grey.svg" alt="">
+                        </a>
+                        <a href="javascript:void(0);" class="mastercard">
+                            <img src="common/img/logo-mastercard-grey.svg" alt="">
+                        </a>
+                        <a href="javascript:void(0);" class="mir">
+                            <img src="common/img/logo-mir-grey.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="social">
+                        <div class="social-title">
+                            Мы в социальных сетях
+                        </div>
+                        <div class="social-links">
+                            <a href="javascript:void(0);">
+                                <svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M16.7472 30.108H21.1308V19.4987H24.0552L24.4426 15.8431H21.1308L21.1354 14.0127C21.1354 13.0598 21.2264 12.5483 22.594 12.5483H24.4218V8.892H21.4968C17.9835 8.892 16.7472 10.6658 16.7472 13.648V15.8431H14.5574V19.4993H16.7472V30.108ZM19.5 39C8.7308 39 0 30.2692 0 19.5C0 8.73015 8.7308 0 19.5 0C30.2692 0 39 8.73015 39 19.5C39 30.2692 30.2692 39 19.5 39Z" fill="#8A9197"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0);">
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.6134 39.2268C30.4456 39.2268 39.2268 30.4456 39.2268 19.6134C39.2268 8.78122 30.4456 0 19.6134 0C8.78122 0 0 8.78122 0 19.6134C0 30.4456 8.78122 39.2268 19.6134 39.2268Z" fill="#8A9197"/>
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.8728 28.2166H20.4123C20.4123 28.2166 20.8773 28.1656 21.1147 27.9097C21.3332 27.6747 21.3262 27.2335 21.3262 27.2335C21.3262 27.2335 21.2961 25.1679 22.2548 24.8637C23.1998 24.5641 24.4134 26.8601 25.6997 27.7429C26.6723 28.411 27.4115 28.2645 27.4115 28.2645L30.8507 28.2166C30.8507 28.2166 32.6499 28.1058 31.7968 26.6912C31.7269 26.5755 31.3 25.6448 29.2397 23.7323C27.0832 21.7307 27.3719 22.0545 29.9697 18.5921C31.5517 16.4835 32.1842 15.1962 31.9867 14.6448C31.7982 14.1197 30.6347 14.2585 30.6347 14.2585L26.7622 14.2826C26.7622 14.2826 26.4751 14.2434 26.2622 14.3707C26.0542 14.4955 25.9203 14.7864 25.9203 14.7864C25.9203 14.7864 25.3074 16.4181 24.49 17.8058C22.7656 20.7339 22.0761 20.8884 21.7943 20.7066C21.1388 20.2829 21.3024 19.0043 21.3024 18.096C21.3024 15.2584 21.7328 14.0753 20.4644 13.769C20.0434 13.6672 19.7336 13.6001 18.6571 13.5893C17.2754 13.5749 16.1059 13.5935 15.4437 13.9179C15.0032 14.1336 14.6633 14.6144 14.8703 14.642C15.1262 14.6763 15.7059 14.7983 16.0132 15.2168C16.4101 15.7566 16.3961 16.9691 16.3961 16.9691C16.3961 16.9691 16.624 20.3095 15.8636 20.7245C15.3416 21.0091 14.6256 20.428 13.0883 17.7715C12.3006 16.4108 11.7058 14.9067 11.7058 14.9067C11.7058 14.9067 11.5912 14.6256 11.3866 14.4752C11.1384 14.2931 10.7916 14.235 10.7916 14.235L7.11173 14.2592C7.11173 14.2592 6.55932 14.2745 6.35654 14.5147C6.17613 14.7284 6.3422 15.1703 6.3422 15.1703C6.3422 15.1703 9.22313 21.9104 12.4852 25.307C15.4762 28.4212 18.8728 28.2166 18.8728 28.2166Z" fill="#3F5060"/>
+                                </svg>
+
+                            </a>
+                            <a href="javascript:void(0);">
+                                <svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.5 0C8.73052 0 0 8.73052 0 19.5C0 30.2695 8.73052 39 19.5 39C30.2695 39 39 30.2695 39 19.5C38.9878 8.73562 30.2644 0.0122419 19.5 0ZM28.5124 11.3768L21.5481 30.8768C21.4492 31.154 21.187 31.3389 20.8929 31.3393H20.8704C20.5678 31.3298 20.3059 31.1257 20.223 30.8343L18.4316 24.563L13.4773 26.4211C13.3988 26.4497 13.3158 26.4643 13.2321 26.4643C13.0036 26.4646 12.7894 26.3524 12.6592 26.1647C12.5289 25.9767 12.499 25.7366 12.5796 25.5227L14.4376 20.5684L8.16637 18.777C7.87699 18.6931 7.67466 18.4322 7.6648 18.1313C7.65527 17.83 7.83992 17.5569 8.12319 17.4539L27.6232 10.4896C27.8762 10.3998 28.1588 10.4634 28.3485 10.6535C28.5386 10.8433 28.6025 11.1259 28.5124 11.3789V11.3768Z" fill="#8A9197"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0);">
+                                <svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_1_12994)">
+                                        <path d="M19.5 0C8.73209 0 0 8.73209 0 19.5C0 30.2679 8.73209 39 19.5 39C30.2679 39 39 30.2679 39 19.5C39 8.73209 30.2679 0 19.5 0ZM19.9133 30.8535C19.913 30.8535 19.9136 30.8535 19.9133 30.8535H19.9085C17.9551 30.8526 16.0357 30.3628 14.331 29.4333L8.14414 31.0558L9.79999 25.0097C8.77851 23.2405 8.24114 21.2332 8.24203 19.1769C8.24471 12.7439 13.4803 7.51037 19.9133 7.51037C23.0351 7.51156 25.9657 8.72674 28.169 10.9319C30.3726 13.1373 31.5854 16.0687 31.5843 19.1861C31.5816 25.6193 26.3454 30.8535 19.9133 30.8535Z" fill="#8A9197"/>
+                                        <path d="M19.9177 9.48145C14.5669 9.48145 10.2153 13.8313 10.2129 19.1782C10.2123 21.0105 10.7253 22.7949 11.6962 24.3388L11.9268 24.7057L10.9466 28.2843L14.6181 27.3214L14.9724 27.5315C16.4617 28.4152 18.169 28.8827 19.9096 28.8833H19.9135C25.2601 28.8833 29.6117 24.5331 29.6141 19.1859C29.615 16.5946 28.6069 14.1583 26.7755 12.3254C24.9441 10.4925 22.5084 9.48234 19.9177 9.48145ZM25.6234 23.3474C25.3803 24.0282 24.2154 24.6498 23.6552 24.7337C23.1526 24.8087 22.517 24.8399 21.8184 24.6182C21.3947 24.4837 20.8517 24.3043 20.1557 24.0041C17.2305 22.7413 15.32 19.7968 15.1742 19.6022C15.0284 19.4076 13.9834 18.0213 13.9834 16.5863C13.9834 15.1515 14.7368 14.446 15.004 14.1544C15.2715 13.8625 15.5875 13.7896 15.7818 13.7896C15.9761 13.7896 16.1707 13.7914 16.3406 13.7997C16.5197 13.8087 16.7601 13.7316 16.9967 14.3002C17.2398 14.884 17.8229 16.3188 17.8958 16.4646C17.9687 16.6107 18.0172 16.7809 17.9202 16.9754C17.8229 17.17 17.4998 17.5899 17.1913 17.9725C17.0618 18.1329 16.8931 18.2757 17.0633 18.5676C17.2332 18.8592 17.8188 19.814 18.6855 20.5871C19.7995 21.5803 20.7392 21.8879 21.0308 22.034C21.3221 22.1798 21.4923 22.1554 21.6625 21.9611C21.8324 21.7665 22.3915 21.1099 22.5858 20.818C22.7801 20.5261 22.9747 20.5749 23.2419 20.6722C23.5094 20.7692 24.9429 21.4746 25.2345 21.6204C25.5261 21.7665 25.7204 21.8394 25.7933 21.9611C25.8665 22.0828 25.8665 22.6663 25.6234 23.3474Z" fill="#8A9197"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_1_12994">
+                                            <rect width="39" height="39" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-inn">ИНН 110117260578 ОГРНИП 321112100016611</div>
+                    <div class="footer-policy">
+                        Мы&nbsp;используем cookies для улучшения работы сайта, анализа трафика и&nbsp;персонализации. Используя сайт или кликая на&nbsp;Я согласен, вы&nbsp;соглашаетесь с&nbsp;нашей <a href="javascript:void(0);">политикой использования cookies</a>. Вы&nbsp;можете прочитать нашу политику <a href="javascript:void(0);">здесь</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- calculateModal -->
+<div class="modal fade" id="calculateModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                ...
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Save changes</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="common/js/jquery-3.6.1.js"></script>
+<script src="common/js/bootstrap5.0.2.min.js"></script>
+<script src="common/js/popper.min.js"></script>
+<script src="common/js/bootstrap-datepicker_1.9.0.min.js"></script>
+<script src="common/js/bootstrap-select.js"></script>
+<script src="common/js/owl.carousel.min.js"></script>
+<script src="common/js/style.js"></script>
+
+</body>
+</html>

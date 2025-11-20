@@ -1,0 +1,123 @@
+.section-faq{
+    padding: 80px 0;
+    @media (max-width: 991px) {
+        padding: 60px 0;
+    }
+    @media (max-width: 576px) {
+        padding: 40px 0;
+    }
+}
+
+.accordion-faq{
+    background-color: #F7F9FB;
+    border-radius: 16px;
+    margin-bottom: 60px;
+    .accordion-item {
+        background-color: transparent;
+        border: 0;
+        border-bottom: 1px solid #D8DCE7;
+        &:last-child{
+            border-bottom: 0;
+        }
+    }
+
+    .accordion-button {
+        color: #3F5060;
+        background-color: transparent;
+        display: flex;
+        justify-content: space-between;
+        &:focus,
+        &:not(.collapsed){
+            border: none;
+            box-shadow: none;
+            background: none;
+        }
+        &:after{
+            content: '';
+            font-size: 35px;
+            line-height: 1;
+            font-weight: 300;
+            background-image: url("../img/ico-plus-dark.svg");
+            background-position: 50% 50%;
+            background-size: 14px 14px;
+            background-color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 7px;
+            width: 34px;
+            height: 34px;
+            margin-left: 15px;
+            transform: rotate(-135deg);
+        }
+        &:not(.collapsed)::after{
+            transform: rotate(0);
+        }
+        &:hover{
+            &:after{
+                background-image: url("../img/ico-plus-light.svg");
+                background-color: #285ED3;
+                transition: .25s ease-in-out;
+            }
+        }
+
+
+    }
+    .accordion-body{
+        padding-top: 0;
+    }
+    @media (max-width: 576px) {
+        .block-title-20{
+            font-size: 17px;
+        }
+    }
+}
+
+.check-osago{
+    border: 2px solid #285ED3;
+    padding: 25px 50px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    @media (max-width: 1199px) {
+        padding: 25px;
+    }
+    @media (max-width: 991px) {
+        flex-direction: column;
+    }
+    @media (max-width: 420px) {
+        padding: 20px 15px;
+    }
+    &--about{
+        max-width: 700px;
+        margin-right: 100px;
+        @media (max-width: 1199px) {
+            margin-right: 20px;
+        }
+        @media (max-width: 991px) {
+            margin-right: 0;
+            margin-bottom: 20px;
+        }
+        @media (max-width: 576px) {
+            text-align: center;
+        }
+    }
+    &--button{
+        flex-shrink: 0;
+        @media (max-width: 576px) {
+            .page-btn{
+                width: 100%;
+            }
+        }
+    }
+    &--title{
+        margin-bottom: 5px;
+        @media (max-width: 576px) {
+            font-size: 17px;
+        }
+    }
+    &--text{
+        letter-spacing: 0.8px;
+    }
+}

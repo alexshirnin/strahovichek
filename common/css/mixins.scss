@@ -1,0 +1,55 @@
+@mixin gradientBlue{
+    background: linear-gradient(292.35deg, #3A3CB0 -14.61%, #4853E6 22.54%, #3AC5DE 90.28%);
+}@mixin gradientBlueHover{
+    background: linear-gradient(292.35deg, #3A3CB0 -14.61%, #4853E6 22.54%, #3AC5DE 60.28%);
+}
+@mixin gradientBorderButton {
+    background: radial-gradient(circle at 100% 100%, #ffffff 0, #ffffff 7px, transparent 7px) 0% 0%/10px 10px no-repeat,
+    radial-gradient(circle at 0 100%, #ffffff 0, #ffffff 7px, transparent 7px) 100% 0%/10px 10px no-repeat,
+    radial-gradient(circle at 100% 0, #ffffff 0, #ffffff 7px, transparent 7px) 0% 100%/10px 10px no-repeat,
+    radial-gradient(circle at 0 0, #ffffff 0, #ffffff 7px, transparent 7px) 100% 100%/10px 10px no-repeat,
+    linear-gradient(#ffffff, #ffffff) 50% 50%/calc(100% - 6px) calc(100% - 20px) no-repeat,
+    linear-gradient(#ffffff, #ffffff) 50% 50%/calc(100% - 20px) calc(100% - 6px) no-repeat,
+    linear-gradient(135deg, rgba(58, 197, 222, 1) 0%, rgba(72, 83, 230, 1) 70%, rgba(58, 60, 176, 1) 100%);
+}
+
+@mixin blockShadow{
+    box-shadow: 4px 4px 15px rgba(138, 145, 151, 0.15);
+}
+// быстрые настройки для меню десктоп и моб версии
+//высота верхней менюшки
+@mixin menuHeight {
+    height: 90px;
+    @media (max-width: $menuBreakpoint) {
+        height: 60px;
+    }
+}
+
+//высота верхней менюшки при скролле
+@mixin menuShrinkHeight {
+    height: 60px;
+}
+
+//высота боковой менюшки
+@mixin mobMenuHeight {
+    height: calc(100vh - 60px);
+}
+
+//ширина боковой менюшки
+@mixin mobMenuWidth {
+    width: calc(100vw - 350px);
+}
+
+//баграунд overlay
+@mixin overlayBg {
+    background: linear-gradient(101.43deg, rgba(255, 255, 255, 0.24) -5.15%, rgba(255, 255, 255, 0.04) 104.36%);
+    backdrop-filter: blur(8px);
+}
+
+//breakpoint при котором меню складывается в мобильный вид
+$menuBreakpoint: 991px;
+
+//настройка ширины overlay и бокового меню
+$mobMenuTop : 60px;
+$mobMenuRight : 350px;
+// быстрые настройки для меню десктоп и моб версии

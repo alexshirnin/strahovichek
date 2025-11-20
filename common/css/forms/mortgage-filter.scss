@@ -1,0 +1,104 @@
+.mortgage-filter{
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0 80px;
+    @media (max-width: 1199px) {
+        width: 100%;
+    }
+    @media (max-width: 991px) {
+        padding: 10px 0 40px;
+    }
+    @media (max-width: 576px) {
+        flex-wrap: wrap;
+    }
+    &--button{
+        cursor: pointer;
+        border-radius: 10px;
+        padding: 22px 15px 22px 80px;
+        box-sizing: border-box;
+        font-size: 18px;
+        font-weight: 600;
+        box-shadow: 0 0 2px #000000 inset;
+        width: calc((100% / 3) - 14px);
+        margin-right: 14px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        transition: 0.25s;
+        @media (max-width: 1399px) {
+            font-size: 16px;
+        }
+        @media (max-width: 991px) {
+            margin-right: 0;
+            width: calc((100% / 3) - 5px);
+            padding: 15px 10px 15px 60px;
+        }
+        @media (max-width: 576px) {
+            width: calc((100% / 2) - 5px);
+        }
+        @media (max-width: 359px) {
+            padding: 15px 5px 15px 50px;
+            font-size: 15px;
+        }
+        &:before{
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 50%;
+            transform: translateY(-50%);
+            @media (max-width: 991px) {
+                left: 20px;
+            }
+            @media (max-width: 359px) {
+                left: 15px;
+            }
+        }
+        &:hover{
+            border-color: #285ED3;
+            box-shadow: 0 0 3px #285ED3 ;
+        }
+        &[data-active='property']:before{
+            width: 29px;
+            height: 32px;
+            background: url("../img/mortgage-ico01.png") no-repeat 0 0;
+        }
+        &[data-active='life']:before{
+            width: 23px;
+            height: 20px;
+            background: url("../img/mortgage-ico02.png") no-repeat 0 0;
+        }
+        &[data-active='prolife']:before{
+            width: 26px;
+            height: 31px;
+            background: url("../img/mortgage-ico03.png") no-repeat 0 0;
+        }
+        @media (max-width: 576px) {
+            &[data-active='prolife']{
+                width: 100%;
+                margin-top: 10px;
+            }
+        }
+        &.active{
+            background: radial-gradient(circle at 100% 100%, #ffffff 0, #ffffff 8px, transparent 8px) 0% 0%/10px 10px no-repeat,
+            radial-gradient(circle at 0 100%, #ffffff 0, #ffffff 8px, transparent 8px) 100% 0%/10px 10px no-repeat,
+            radial-gradient(circle at 100% 0, #ffffff 0, #ffffff 8px, transparent 8px) 0% 100%/10px 10px no-repeat,
+            radial-gradient(circle at 0 0, #ffffff 0, #ffffff 8px, transparent 8px) 100% 100%/10px 10px no-repeat,
+            linear-gradient(#ffffff, #ffffff) 50% 50%/calc(100% - 4px) calc(100% - 20px) no-repeat,
+            linear-gradient(#ffffff, #ffffff) 50% 50%/calc(100% - 20px) calc(100% - 4px) no-repeat,
+            linear-gradient(135deg, #3ac5de 0%, #3db7ea 39%, #4853e6 70%, #3a3cb0 100%);
+            border: 0;
+            color: #285ED3;
+            box-shadow: none;
+            &[data-active='property']:before{
+                background-image: url("../img/mortgage-ico01-color.png");
+            }
+            &[data-active='life']:before{
+                background-image: url("../img/mortgage-ico02-color.png");
+            }
+            &[data-active='prolife']:before{
+                background-image: url("../img/mortgage-ico03-color.png");
+            }
+        }
+    }
+}

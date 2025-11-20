@@ -1,0 +1,55 @@
+.section-numbers{
+    &--wrap {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 80px 0;
+        @media (max-width: 991px) {
+            padding: 40px 0;
+        }
+        @media (max-width: 576px) {
+            padding: 20px 0;
+        }
+    }
+    &--point{
+        letter-spacing: 0.8px;
+        width: 25%;
+        text-align: center;
+    }
+    &--title{
+        font-family: Montserrat, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        color: #285ED3;
+    }
+    @media (max-width: 991px) {
+        &--point{
+            width: 50%;
+            margin: 15px 0;
+        }
+    }
+    @media (max-width: 576px) {
+        &--point{
+            margin: 10px 0;
+        }
+        &--title{
+            font-size: 30px;
+        }
+        &--about{
+            font-size: 14px;
+        }
+    }
+    @media (max-width: 450px) {
+        &--point {
+            width: 100%;
+        }
+    }
+    @media (max-width: 369px) {
+        &--title{
+            font-size: 27px;
+        }
+        &--about{
+            font-size: 12px;
+        }
+    }
+}

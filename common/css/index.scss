@@ -1,0 +1,378 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    height: auto;
+    margin: 0 auto;
+    background: #fff;
+    color: #3F5060;
+    line-height: normal;
+    max-width: 2560px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex-grow: 1;
+}
+sup{
+    font-size: 75%;
+}
+picture{
+    display: flex;
+    flex-direction: column;
+}
+strong{
+    font-weight: 700;
+}
+a{
+    color: inherit;
+    transition: 0.25s;
+    &:hover{
+        color: #285ED3;
+        transition: 0.25s;
+    }
+}
+.rel{
+    position: relative;
+}
+.fz-15{
+    font-size: 15px;
+}
+.ml-0{
+    margin-left: 0!important;
+}
+.color-blue{
+    color: #285ED3!important;
+}
+.header-title{
+    font-family: Montserrat, sans-serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #fff;
+    @media (max-width: 1399px) {
+        font-size: 40px;
+    }
+    @media (max-width: 767px) {
+        font-size: 35px;
+    }
+    @media (max-width: 576px) {
+        font-size: 28px;
+    }
+}
+.section-title{
+    font-family: Montserrat, sans-serif;
+    font-weight: 700;
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #262D3D;
+    @media (max-width: 1399px) {
+        font-size: 30px;
+    }
+    @media (max-width: 767px) {
+        font-size: 25px;
+    }
+    @media (max-width: 576px) {
+        font-size: 20px;
+    }
+}
+.section-subtitle{
+    font-weight: 300;
+    font-size: 30px;
+    margin-bottom: 20px;
+    @media (max-width: 1399px) {
+        font-size: 25px;
+    }
+    @media (max-width: 767px) {
+        font-size: 20px;
+    }
+    @media (max-width: 359px) {
+        font-size: 18px;
+    }
+}
+
+.block-title-16{
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+.block-title-18{
+    font-family: Montserrat, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+.block-title-20{
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    @media (max-width: 767px) {
+        font-size: 18px;
+    }
+}
+.block-title-24{
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    @media (max-width: 767px) {
+        font-size: 18px;
+    }
+}
+
+.section-text{
+
+}
+
+
+.page-btn{
+    font-family: Montserrat, sans-serif;
+    text-align: center;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 15px 70px 15px 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    @include gradientBlue;
+    border-radius: 10px;
+    position: relative;
+    border: none;
+    overflow: hidden;
+    transition: 0.25s;
+    &:before{
+        content: '';
+        position: absolute;
+        right: 35px;
+        top: calc(50% - 7px);
+        width: 32px;
+        height: 14px;
+        background-image: url("data:image/svg+xml,%3Csvg width='32' height='13' viewBox='0 0 32 13' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M31.3976 7.03033C31.6905 6.73744 31.6905 6.26256 31.3976 5.96967L26.6247 1.1967C26.3318 0.903806 25.8569 0.903806 25.564 1.1967C25.2711 1.48959 25.2711 1.96447 25.564 2.25736L29.8066 6.5L25.564 10.7426C25.2711 11.0355 25.2711 11.5104 25.564 11.8033C25.8569 12.0962 26.3318 12.0962 26.6247 11.8033L31.3976 7.03033ZM0.587891 7.25H30.8673V5.75H0.587891V7.25Z' fill='white'/%3E%3C/svg%3E%0A");
+        background-position: 0 0;
+        background-repeat: no-repeat;
+        background-size: contain;
+        transition: 0.25s;
+    }
+
+    &:hover{
+        color: #fff;
+        box-shadow: 4px 6px 10px rgba(0,0,0,0.2);
+        &:before {
+            right: 20px;
+            transition: 0.25s;
+        }
+    }
+    span{
+        border-right: 2px solid #fff;
+        padding: 8px 30px 8px 0;
+        margin-right: 20px;
+    }
+    &.white{
+        background: transparent;
+        @include gradientBorderButton;
+        border-radius: 10px;
+        box-sizing: border-box;
+        color: #285ED3;
+        padding: 9px 30px;
+        transition: 0.25s;
+        &:before{
+            display: none;
+        }
+        span{
+            padding: 8px 0;
+            margin: 0;
+            border: none;
+        }
+        &:hover{
+            color: #fff;
+            @include gradientBlue;
+            transition: 0.25s;
+        }
+    }
+    &.transparent{
+        background: transparent;
+        border: 2px solid #fff;
+        padding: 22px 20px;
+        transition: 0.25s;
+        &:before{
+            display: none;
+        }
+        &:hover{
+            @include gradientBorderButton;
+            color: #285ED3;
+            transition: 0.25s;
+        }
+    }
+    &.no-arrow{
+        padding: 15px 35px;
+        &:before{
+            display: none;
+        }
+        span{
+            border: none;
+            margin-right: 0;
+            padding-right: 0;
+        }
+    }
+    &.btn-insurer-transparent{
+        padding: 15px 35px;
+        color: #3F5060;
+        background: transparent;
+        &:before{
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            border: 2px solid #3F5060;
+            border-radius: 12px;
+            transition: none;
+            background: none;
+        }
+        span{
+            border-color: transparent;
+            margin-right: 0;
+            padding-right: 0;
+            position: relative;
+            border-radius: 10px;
+        }
+        &:hover{
+            @include gradientBorderButton;
+            color: #285ED3;
+            transition: 0.25s;
+            &:before{
+                border-color: transparent;
+            }
+        }
+    }
+}
+.text-white{
+    color: #fff;
+}
+.text-blue{
+    color: #285ED3;
+}
+.text-weight-300{
+    font-weight: 300;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+input[type=checkbox] {
+    display: none;
+}
+input[type=checkbox] + label,
+input[type=checkbox] + span{
+    padding-left: 30px;
+    position: relative;
+    cursor: pointer;
+    &:before{
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 20px;
+        height: 20px;
+        border-radius: 3px;
+        border: 1px solid rgba(#285ED3, 0.5);
+        flex-shrink: 0;
+    }
+    &:hover{
+        &:before{
+            border-color: #285ED3;
+        }
+    }
+}
+input[type=checkbox]:checked + span,
+input[type=checkbox]:checked + label{
+    &:before{
+        background-color: #285ED3;
+        background-image: url('../img/ico-check.svg');
+        background-repeat: no-repeat;
+        background-position: 50% 50%;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .show-767{
+        display: none!important;
+    }
+}
+@media (max-width: 767px) {
+    .hide-767{
+        display: none!important;
+    }
+}
+@media (min-width: 992px) {
+    .show-991{
+        display: none!important;
+    }
+}
+@media (max-width: 991px) {
+    .hide-991{
+        display: none!important;
+    }
+}
+
+.ruble{
+    font-family: Saira, sans-serif;
+    line-height: 1;
+}
+
+@media (min-width: 992px) {
+    .toTop {
+        position: fixed;
+        right: 100px;
+        bottom: 100px;
+        cursor: pointer;
+        z-index: 50;
+        display: none;
+        border-radius: 50%;
+        -webkit-transition: 0.25s;
+        transition: 0.25s;
+    }
+    .toTop:hover {
+        @include gradientBlue;
+        -webkit-transition: 0.25s;
+        transition: 0.25s;
+        svg circle{
+            fill: transparent;
+        }
+    }
+    .toTop.active {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+        -webkit-box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.15);
+        box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.15);
+    }
+}
+
+@media (max-width: 991px) {
+    .toTop.active {
+        height: 0;
+        width: 0;
+        display: none;
+    }
+}
+
+

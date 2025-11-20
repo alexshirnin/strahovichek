@@ -1,0 +1,252 @@
+.offers {
+    padding: 50px 0;
+    background: linear-gradient(to bottom, rgba(239, 242, 247, 0.9623), rgba(242, 244, 248, 0.97));
+    @media (max-width: 991px) {
+        padding: 30px 0;
+    }
+    .offers-list{
+        @media (min-width: 1200px) {
+            padding-top: 30px;
+        }
+    }
+    .offers-point{
+        background-color: #fff;
+        border-radius: 20px;
+        width: 260px;
+        transition: 0.25s;
+        &:hover{
+            @include blockShadow;
+        }
+        @media (max-width: 991px) {
+            width: auto;
+            height: 100%;
+        }
+    }
+
+    .offers-point--head{
+        margin-bottom: 10px;
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .offers-point--body{
+        padding: 20px 15px;
+        @media (max-width: 1199px) {
+            padding: 20px 10px;
+        }
+    }
+    .offers-form{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .offers-label{
+        font-family: Montserrat, sans-serif;
+        @include gradientBlue;
+        color: #fff;
+        border-radius: 20px 0;
+        padding: 10px 27px 10px 24px;
+        margin-bottom: 5px;
+        font-size: 20px;
+        font-weight: 600;
+        @media (max-width: 359px) {
+            font-size: 17px;
+        }
+    }
+    .offers-price{
+        font-family: Montserrat, sans-serif;
+        display: flex;
+        flex-direction: column;
+        padding-left: 25px;
+        @media (max-width: 499px) {
+            padding-left: 15px;
+        }
+        .offers-price--title{
+            font-size: 20px;
+            padding-bottom: 5px;
+        }
+        .offers-price--total{
+            font-size: 30px;
+        }
+        @media (max-width: 1199px) {
+            .offers-price--title{
+                font-size: 14px;
+                padding-bottom: 0;
+            }
+            .offers-price--total{
+                font-size: 22px;
+            }
+        }
+    }
+    .offers-input{
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        margin-bottom: 15px;
+        @media (max-width: 1399px) {
+            width: calc(100% - 30px);
+        }
+        span{
+            font-size: 14px;
+            font-weight: 300;
+            margin-bottom: 8px;
+            padding-left: 15px;
+        }
+        input{
+            font-family: Montserrat, sans-serif;
+            font-size: 16px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 18px;
+            background-color: #F3F5FB;
+        }
+    }
+    .offers-button{
+        margin: 5px 5px 0 5px;
+        width: 100%;
+        button{
+            width: 100%;
+        }
+        @media (max-width: 991px) {
+            justify-content: flex-start;
+            button {
+                width: 200px
+            }
+        }
+    }
+    .offers-point:not(.point-big) {
+        .offers-point--head {
+            position: relative;
+            padding-bottom: 10px;
+            margin-bottom: 16px;
+            &:before {
+                content: '';
+                position: absolute;
+                left: 15px;
+                bottom: 0;
+                width: calc(100% - 30px);
+                height: 3px;
+                @include gradientBlue;
+            }
+            @media (max-width: 1199px) {
+                margin-bottom: 0;
+            }
+        }
+    }
+    .offers-point.point-big{
+        width: 540px;
+        @media (max-width: 1199px) {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        @media (max-width: 991px) {
+            width: 410px;
+        }
+        @media (max-width: 576px) {
+            width: 320px;
+        }
+        @media (max-width: 359px) {
+            width: 300px;
+        }
+        .offers-point--body{
+            padding: 20px 10px;
+            @media (max-width: 1199px) {
+                padding: 20px 0;
+            }
+        }
+        .offers-label{
+            display: flex;
+            align-items: center;
+            padding: 30px 50px 30px 40px;
+            margin-right: 20px;
+            margin-bottom: 0;
+            &:before{
+                content: '';
+                margin-right: 20px;
+                width: 70px;
+                height: 71px;
+                background: url("../img/offers-ico01.png") no-repeat 0 0;
+                background-size: contain;
+            }
+            @media (max-width: 1199px) {
+                padding: 19px 15px 18px 15px;
+                margin-right: 90px;
+                &:before{
+                    width: 55px;
+                    height: 55px;
+                }
+            }
+            @media (max-width: 991px) {
+                margin-right: 35px;
+                &:before{
+                    margin-right: 10px;
+                }
+            }
+            @media (max-width: 576px) {
+                margin-right: 15px;
+            }
+            @media (max-width: 359px) {
+                &:before{
+                    width: 40px;
+                    height: 40px;
+                }
+            }
+        }
+        .offers-price{
+            @media (max-width: 576px) {
+                padding-left: 0;
+            }
+        }
+        .offers-point--head{
+            margin-bottom: 10px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            @media (max-width: 1199px) {
+                margin-bottom: 12px;
+            }
+        }
+        .offers-input{
+            margin: 0 10px 15px;
+            @media (max-width: 1399px) {
+                width: calc(50% - 20px)
+            }
+        }
+        .offers-button{
+            margin: 5px 10px 0 0;
+            display: flex;
+            justify-content: flex-end;
+            button{
+                width: calc(50% - 20px);
+            }
+            @media (max-width: 991px) {
+                margin: 5px 10px 0 10px;
+                justify-content: flex-start;
+                button {
+                    width: 200px
+                }
+            }
+        }
+    }
+    @media (max-width: 1399px) {
+        .page-btn.white{
+            font-size: 16px;
+            padding: 9px 20px;
+            span{
+                padding: 0;
+            }
+        }
+    }
+}
+
+.offers-slider{
+    .owl-stage{
+        display: flex;
+        @media (max-width: 369px) {
+            margin-left: 0;
+        }
+    }
+    .owl-item{
+        padding-bottom: 20px;
+    }
+}

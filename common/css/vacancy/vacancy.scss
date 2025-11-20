@@ -1,0 +1,191 @@
+.section-vacancy{
+    padding: 80px 0;
+    @media (max-width: 991px) {
+        padding: 60px 0;
+    }
+    @media (max-width: 576px) {
+        padding: 40px 0;
+    }
+
+    .vacancy-title{
+        margin-bottom: 20px;
+    }
+    .section-about{
+        max-width: 550px;
+        margin-bottom: 50px;
+        @media (max-width: 991px) {
+            margin-bottom: 35px;
+        }
+        @media (max-width: 576px) {
+            margin-bottom: 25px;
+        }
+    }
+
+    .vacancy-form{
+        background-color: #F3F4F8;
+        border-radius: 16px;
+        padding: 25px 30px;
+        @media (max-width: 576px) {
+            padding: 25px 20px;
+        }
+        &--title{
+            margin-left: 12px;
+            margin-bottom: 10px;
+            @media (max-width: 991px) {
+                text-align: center;
+                margin-left: 0;
+            }
+            @media (max-width: 576px) {
+                margin-bottom: 20px;
+            }
+        }
+
+        &--head{
+            display: flex;
+            &-wrap{
+                display: flex;
+                width: 60%;
+                flex-wrap: wrap;
+            }
+            @media (max-width: 991px) {
+                flex-direction: column;
+                &-wrap{
+                    width: 100%;
+                }
+            }
+        }
+        &--footer{
+            display: flex;
+            align-items: center;
+            margin: 8px 12px 0;
+            @media (max-width: 991px) {
+                flex-direction: column;
+            }
+        }
+
+        &--input,
+        &--textarea{
+            margin: 12px;
+            input,
+            textarea{
+                width: 100%;
+                border: none;
+                padding: 13px 25px;
+                font-style: italic;
+                border-radius: 20px;
+                &::-webkit-input-placeholder {
+                    color: #9D9D9D;
+                    font-weight: 100;
+                }
+                &:-moz-placeholder {
+                    color: #9D9D9D;
+                    opacity: 1;
+                    font-weight: 100;
+                }
+                &::-moz-placeholder {
+                    color: #9D9D9D;
+                    opacity: 1;
+                    font-weight: 100;
+                }
+                &:-ms-input-placeholder {
+                    color: #9D9D9D;
+                    font-weight: 100;
+                }
+                &::-ms-input-placeholder {
+                    color: #9D9D9D;
+                    font-weight: 100;
+                }
+                &::placeholder {
+                    color: #9D9D9D;
+                    font-weight: 100;
+                }
+            }
+        }
+        &--input{
+            width: calc(50% - 24px);
+            @media (max-width: 576px) {
+                width: 100%;
+                margin: 0 0 12px 0;
+            }
+        }
+        &--textarea{
+            flex-grow: 1;
+            @media (max-width: 576px) {
+                margin: 0 0 12px 0;
+            }
+            textarea{
+                height: 100%;
+                min-height: 110px;
+
+            }
+        }
+        &--policy{
+            font-size: 14px;
+            font-weight: 100;
+            color: #4E4E4E;
+            display: flex;
+            width: 30%;
+            @media (max-width: 1199px) {
+                width: 35%;
+            }
+            @media (max-width: 991px) {
+                width: auto;
+                margin-bottom: 20px;
+            }
+            @media (max-width: 576px) {
+                font-size: 12px;
+            }
+            a, i{
+                color: #4E4E4E;
+            }
+            &:hover{
+                input[type=checkbox] + span{
+                    &:before{
+                        border-color: #285ED3;
+                    }
+                }
+            }
+       }
+
+        .form-button{
+            flex-grow: 1;
+            text-align: right;
+            @media (max-width: 420px) {
+                text-align: inherit;
+                width: 100%;
+                .page-btn{
+                    width: 100%;
+                }
+            }
+        }
+        .attach-file {
+            width: 31%;
+            @media (max-width: 991px) {
+                width: auto;
+                margin-bottom: 40px;
+            }
+            &--wrap{
+                display: flex;
+                align-items: center;
+                cursor: pointer;
+                white-space: nowrap;
+            }
+            &--input {
+                opacity: 0;
+                visibility: hidden;
+                position: absolute;
+            }
+            &--name{
+                max-width: 300px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            &--icon {
+                width: 22px;
+                height: 22px;
+                margin-right: 20px;
+            }
+
+        }
+    }
+}

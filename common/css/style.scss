@@ -1,0 +1,109 @@
+@import "default";
+@import "mixins";
+@import "fonts";
+@import "index";
+
+/*start menu-top*/
+@import "menu-top";
+/*end menu-top*/
+
+/*start header*/
+@import "section-head";
+/*end header*/
+
+/*start section-top*/
+@import "main/section-top";
+/*end section-top*/
+
+/*start advantages*/
+@import "main/advantages";
+/*end advantages*/
+
+/*start offers*/
+@import "main/offers";
+/*end offers*/
+
+/*start paperwork*/
+@import "main/paperwork";
+/*end paperwork*/
+
+/*start convenience*/
+@import "main/convenience";
+/*end convenience*/
+
+/*start information*/
+@import "main/information";
+/*end information*/
+
+/*start main-partners*/
+@import "main/partners";
+/*end main-partners*/
+
+/*start main-about*/
+@import "main/about";
+/*end main-about*/
+
+
+/*start section-numbers*/
+@import "about/numbers";
+/*end section-numbers*/
+
+/*start services*/
+@import "about/services";
+/*end services*/
+
+/*start advantages*/
+@import "about/advantages";
+/*end advantages*/
+
+/*start faq*/
+@import "faq/faq";
+/*end faq*/
+
+/*start news*/
+@import "news/news";
+/*end news*/
+
+/*start news-item*/
+@import "news/news-item";
+/*end news-item*/
+
+/*start vacancy*/
+@import "vacancy/vacancy";
+/*end vacancy*/
+
+/*start feedback*/
+@import "feedback/feedback";
+/*end feedback*/
+
+/*start documents*/
+@import "documents/documents";
+/*end documents*/
+
+/*start form-osago*/
+@import "forms/form-osago";
+/*end form-osago*/
+
+/*start choice-company*/
+@import "forms/choice-company";
+/*end choice-company*/
+
+/*start rating-stars*/
+@import "rating-stars";
+/*end rating-stars*/
+
+/*start mortgage-filter*/
+@import "forms/mortgage-filter";
+/*end mortgage-filter*/
+
+/*start rating-modal*/
+@import "forms/rating-modal";
+/*end rating-modal*/
+
+/*start section-content*/
+@import "section-content";
+/*end section-content*/
+
+/*start footer*/
+@import "footer";
+/*end footer*/

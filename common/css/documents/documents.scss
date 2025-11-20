@@ -1,0 +1,62 @@
+.section-documents{
+    padding: 50px 0;
+    @media (max-width: 991px) {
+        padding: 40px 0;
+    }
+    .documents-block{
+        margin-bottom: 25px;
+        &--wrapper{
+            display: flex;
+            flex-wrap: wrap;
+        }
+    }
+    .documents-title{
+        margin-bottom: 25px;
+    }
+    .documents-link{
+        padding: 30px 50px;
+        margin: 0 10px 10px 0;
+        border-radius: 16px;
+        background-color: #F3F4F8;
+        display: inline-flex;
+        align-items: flex-start;
+        text-decoration: none;
+        width: 100%;
+        max-width: 420px;
+        @media (max-width: 991px) {
+            max-width: inherit;
+        }
+        @media (max-width: 576px) {
+            padding: 20px 15px 15px;
+        }
+        &--icon{
+            margin-right: 20px;
+            margin-top: 5px;
+        }
+        &--wrap{
+            display: flex;
+            flex-direction: column;
+        }
+        &--title{
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        &--text{
+            font-size: 14px;
+            padding: 5px 0 5px 26px;
+            color: #9D9D9D;
+            background: url("../img/ico-upload.svg") no-repeat 0 5px;
+        }
+        &:hover{
+            @include gradientBlue;
+            transition: 0.25s;
+            .documents-link--title,
+            .documents-link--text{
+                color: #fff;
+            }
+            .documents-link--text{
+                background: url("../img/ico-upload-white.svg") no-repeat 0 5px;
+            }
+        }
+    }
+}

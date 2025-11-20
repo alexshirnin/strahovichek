@@ -1,0 +1,120 @@
+.rating-modal{
+
+    .modal-body{
+        padding: 40px 90px 50px;
+        text-align: center;
+        @media (max-width: 576px) {
+            padding: 40px 30px;
+        }
+        @media (max-width: 359px) {
+            padding: 30px 15px;
+        }
+    }
+
+    &--icon{
+        margin-bottom: 25px;
+        img{
+            height: 100px;
+            transition: 0.25s;
+            @media (max-width: 576px) {
+                height: 70px;
+            }
+        }
+        &.active{
+            margin-bottom: 10px;
+            img{
+                height: 40px;
+            }
+        }
+    }
+    &--title{
+        margin-bottom: 20px;
+    }
+    &--text{
+        margin-bottom: 25px;
+        @media (max-width: 576px) {
+            font-size: 14px;
+        }
+    }
+}
+
+.form-rating{
+    &--stars{
+        margin-bottom: 30px;
+    }
+    &--button{
+        margin-top: 15px;
+        .btn{
+            width: 100%;
+            height: 68px;
+        }
+    }
+    &--quiz{
+        textarea{
+            width: 100%;
+            min-height: 190px;
+            border-color: #909FB9;
+            border-radius: 10px;
+            padding: 10px;
+            transition: 0.25s;
+            &:hover{
+                border-color: #285ED3;
+            }
+        }
+        .form-input{
+            text-align: left;
+            margin-bottom: 15px;
+            color: #909FB9;
+        }
+    }
+    input[type=checkbox] {
+        + label:before,
+        + span:before {
+            border-radius: 50%;
+            border: 1px solid #8A9197;
+        }
+        + label:hover:before,
+        + span:hover:before {
+            border-color: #285ED3;
+        }
+    }
+    input[type=checkbox]:checked + span:before,
+    input[type=checkbox]:checked + label:before{
+        background-color: transparent;
+        border: none;
+        background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23285ED3'/%3E%3Ccircle cx='10' cy='10' r='10' fill='url(%23paint0_radial_44_11464)'/%3E%3Cpath d='M9.92335 13.4516C9.64665 13.4516 9.37972 13.3488 9.17795 13.1633L6.33889 10.5542C5.904 10.1545 5.88519 9.48826 6.29685 9.06606C6.70851 8.64386 7.39471 8.6255 7.8297 9.02524L9.86086 10.8919L13.1416 7.34892C13.5419 6.91654 14.2275 6.88121 14.6729 7.26979C15.1182 7.65846 15.1547 8.32404 14.7543 8.75642L10.7297 13.1027C10.5342 13.3137 10.2593 13.4392 9.96704 13.4507C9.95244 13.4513 9.93785 13.4516 9.92335 13.4516Z' fill='white'/%3E%3Cdefs%3E%3CradialGradient id='paint0_radial_44_11464' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='translate(26.1765 10) rotate(167.157) scale(58.2212 39.1204)'%3E%3Cstop stop-color='%233A3CB0'/%3E%3Cstop offset='0.354167' stop-color='%234853E6'/%3E%3Cstop offset='0.765625' stop-color='%233DB7EA'/%3E%3Cstop offset='0.989583' stop-color='%233AC5DE'/%3E%3C/radialGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+    }
+}
+
+.form-rating--quiz-passed{
+    &.active{
+        padding-bottom: 10px;
+    }
+}
+
+.form-rating--quiz-failed{
+    &.active{
+        padding-bottom: 10px;
+    }
+}
+
+.modal {
+    .modal-content {
+        border-radius: 20px;
+    }
+
+    .btn-close {
+        position: absolute;
+        right: -15px;
+        top: -15px;
+        border-radius: 50%;
+        background-color: #fff;
+        border: 2px solid #3F5060;
+        padding: 8px;
+        opacity: 1;
+        @media (max-width: 576px) {
+            right: 5px;
+            top: 5px;
+        }
+    }
+}
